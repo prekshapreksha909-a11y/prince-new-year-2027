@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy New Year 2027, Prince ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="stars" aria-hidden="true"></div>
+  <header class="hero">
+    <p class="eyebrow">A LITTLE NEW YEAR SURPRISE</p>
+    <h1>For you, <span>Prince</span> ✨</h1>
+    <p class="hero-copy">Some people make ordinary days feel unforgettable.<br>This little corner of the universe is for one of them.</p>
+    <button class="gold-button" id="startBtn">Open your surprise <span>✦</span></button>
+    <p class="scroll-note">MADE WITH A LITTLE LOVE & A LOT OF MEMORIES</p>
+  </header>
+
+  <main id="mainContent" class="hidden">
+    <section class="intro section">
+      <p class="eyebrow">BEFORE THE YEAR BEGINS</p>
+      <h2>Here's to another chapter<br><em>of our friendship.</em></h2>
+      <p>Before the calendar turns, I wanted to pause and celebrate the memories, laughs and little moments that made this year special.</p>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">OUR LITTLE TIME CAPSULE</p>
+        <h2>Moments worth keeping</h2>
+        <p>Every picture has a story. These are a few of mine.</p>
+      </div>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <section class="letter-section section">
+      <p class="eyebrow">A NOTE FROM ME TO YOU</p>
+      <h2>There are things<br><em>I want you to know...</em></h2>
+      <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the letter">
+        <div class="envelope-flap"></div><div class="letter-paper"><span>For Prince,</span><br>with love ♡</div>
+        <div class="envelope-front">✉</div>
+      </div>
+      <button class="gold-button" id="letterBtn">Read your letter</button>
+    </section>
+
+    <section class="wishes section">
+      <p class="eyebrow">MY WISHES FOR YOU</p>
+      <h2>May 2027 bring you...</h2>
+      <div class="wish-grid">
+        <article><span>☾</span><h3>Peace</h3><p>For the days when life feels too loud.</p></article>
+        <article><span>✧</span><h3>Happiness</h3><p>In the smallest and simplest moments.</p></article>
+        <article><span>☆</span><h3>Success</h3><p>For every dream you're brave enough to chase.</p></article>
+      </div>
+    </section>
+
+    <section class="final section">
+      <p class="eyebrow">ONE LAST THING...</p>
+      <h2>Ready for a little magic?</h2>
+      <button class="gold-button" id="celebrateBtn">Make a wish for 2027 ✨</button>
+      <p id="finalMessage" class="final-message"></p>
+    </section>
+  </main>
+
+  <footer>Made especially for Prince · New Year 2027 <span>✦</span></footer>
+
+  <div class="modal hidden" id="letterModal" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+    <div class="modal-card">
+      <button class="close" id="closeModal" aria-label="Close">×</button>
+      <p class="eyebrow">A LETTER FOR YOU</p>
+      <h2 id="letterTitle">Dear Prince,</h2>
+      <div id="letterText" class="letter-text"></div>
+      <p class="signature">With lots of love, always ♡</p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

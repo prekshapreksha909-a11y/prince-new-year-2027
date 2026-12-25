@@ -1,0 +1,8 @@
+{
+  "name": "prince-new-year-2027",
+  "version": "1.0.0",
+  "description": "A New Year surprise website for Prince",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node server.js" },
+  "dependencies": { "express": "^4.21.2" }
+}
