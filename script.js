@@ -10,9 +10,9 @@ for (let i = 0; i < 110; i++) {
 }
 
 const memories = [
-  "A moment to remember my prince", "The happiest little memory", "One for the storybook",
-  "A day full of laughter", "Our kind of chaos", "A favourite moment",
-  "A memory I will keep in my heart", "Thank you for tolerating ", "A little piece of happiness",
+  "A moment to remember my prince", "The happiest little memory", "The moments that matter your princess..!!",
+  "A day full of laughter with you..!!", "Our kind of chaos", "Forever grateful for ur love..!!",
+  "A memory I will keep in my heart", "Thank you for tolerating me.. ", "A little piece of happiness",
   "The smiles say it all", "One more beautiful memory", "Forever grateful for ur love..!!",
   "The moments that matter your princess..!!", "A friendship snapshot", "Here's to many more"
 ];
@@ -81,7 +81,8 @@ document.addEventListener("keydown", e => { if (e.key === "Escape") closeLetter(
 
 document.getElementById("celebrateBtn").addEventListener("click", () => {
   document.getElementById("finalMessage").textContent =
-    "May all your wishes find their way to you. Happy 2027, Prince! ✨";
+    "May all your wishes find their way to you. This Sunshine will always be with uh. I promise whatever the situation comes I wont let uh go away from me, Let us begain this year with full of love and laughter. Happy 2027, Prince! ✨"
+                                                    LOVE YOU JASTII...!!!;
   for (let i = 0; i < 45; i++) {
     const spark = document.createElement("span");
     spark.textContent = ["✦", "✧", "•", "★"][i % 4];
