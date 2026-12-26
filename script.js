@@ -11,9 +11,9 @@ for (let i = 0; i < 110; i++) {
 
 const memories = [
   "A moment to remember my prince", "The happiest little memory", "One for the storybook",
-  "A day full of laughter", "Our kind of chaos", "A favourite moment",
+  "A day full of laughter with him", "Our kind of chaos", "A favourite moment left in heart..!!",
   "A memory I will keep in my heart", "Thank you for tolerating ", "A little piece of happiness",
-  "The smiles say it all", "One more beautiful memory", "Forever grateful",
+  "The smiles say it all", "One more beautiful memory", "Forever grateful for ur love..!!",
   "The moments that matter your princess..!!", "A friendship snapshot", "Here's to many more"
 ];
 
