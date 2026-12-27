@@ -13,7 +13,7 @@ const memories = [
   "A moment to remember my prince", "The happiest little memory", "The moments that matter your princess..!!",
   "A day full of laughter with you..!!", "Forever grateful for ur love..!!",
   "A memory I will keep in my heart", "Thank you for tolerating me.. ", "A little piece of happiness",
- "One more beautiful memory", "Forever grateful for ur love..!!",
+ "One more beautiful memory",
  "A friendship snapshot"
 ];
 
