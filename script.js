@@ -81,8 +81,8 @@ document.addEventListener("keydown", e => { if (e.key === "Escape") closeLetter(
 
 document.getElementById("celebrateBtn").addEventListener("click", () => {
   document.getElementById("finalMessage").textContent =
-    "May all your wishes find their way to you. This Sunshine will always be with uh. I promise whatever the situation comes I wont let uh go away from me, Let us begain this year with full of love and laughter. Happy 2027, Prince! ✨"
-                                                    LOVE YOU JASTII...!!!;
+    "May all your wishes find their way to you. This Sunshine will always be with uh. I promise whatever the situation comes I wont let uh go away from me, Let us begain this year with full of love and laughter. Happy 2027, Prince! ✨
+                                                    LOVE YOU JASTII...!!!";
   for (let i = 0; i < 45; i++) {
     const spark = document.createElement("span");
     spark.textContent = ["✦", "✧", "•", "★"][i % 4];
